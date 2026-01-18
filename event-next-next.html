@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms & Conditions</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f9fafb;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 40px;
+        }
+
+        .header-section {
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .icon-box {
+            flex-shrink: 0;
+        }
+
+        .icon-box svg {
+            width: 80px;
+            height: 80px;
+            color: #f97316;
+        }
+
+        .header-content h1 {
+            font-size: 28px;
+            font-weight: bold;
+            color: #111827;
+            margin-bottom: 15px;
+        }
+
+        .header-content p {
+            color: #374151;
+            font-size: 15px;
+        }
+
+        .terms-section {
+            margin-top: 40px;
+        }
+
+        .terms-section h2 {
+            font-size: 24px;
+            font-weight: bold;
+            color: #111827;
+            margin-bottom: 20px;
+        }
+
+        .terms-list {
+            color: #1f2937;
+        }
+
+        .terms-list p {
+            margin-bottom: 15px;
+        }
+
+        .checkbox-term {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin-bottom: 15px;
+        }
+
+        .checkbox-term input[type="checkbox"] {
+            margin-top: 4px;
+            width: 18px;
+            height: 18px;
+            cursor: pointer;
+            accent-color: #f97316;
+        }
+
+        .checkbox-term label {
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .proceed-btn {
+            margin-top: 30px;
+            padding: 12px 32px;
+            background-color: #f97316;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .proceed-btn:hover {
+            background-color: #ea580c;
+        }
+
+        .proceed-btn:disabled {
+            background-color: #9ca3af;
+            cursor: not-allowed;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+            }
+
+            .header-section {
+                flex-direction: column;
+            }
+
+            .header-content h1 {
+                font-size: 22px;
+            }
+
+            .icon-box svg {
+                width: 60px;
+                height: 60px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header-section">
+            <div class="icon-box">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+                </svg>
+            </div>
+            <div class="header-content">
+                <h1>ONLY FOR FEMALES AND MIXED GROUPS</h1>
+                <p>
+                    Boomerang creates a fun and safe environment for families to reclaim public spaces. 
+                    As such, a strict entrance criteria applies. Entrance will be denied for any violations 
+                    of the below. You here by agree to the following Terms and Conditions.
+                </p>
+            </div>
+        </div>
+
+        <div class="terms-section">
+            <h2>Terms and Conditions</h2>
+            
+            <div class="terms-list">
+                <div class="checkbox-term">
+                    <input type="checkbox" id="cnicTerm" onchange="toggleButton()">
+                    <label for="cnicTerm">
+                        You have to bring your CNIC and EasyTicket Pass to enter the concert venue.
+                    </label>
+                </div>
+
+                <p>
+                    Firearms, outside food, cigarettes, drinks and water bottles are not allowed. 
+                    Rights to admission are reserved by the management.
+                </p>
+
+                <p>Outside food and beverages are not allowed.</p>
+
+                <p>
+                    Tickets/Invites obtained from any unauthorized source will be deemed void. 
+                    There are no printed tickets for this event.
+                </p>
+
+                <p>
+                    Management will not be responsible for any loss, injury or damage that you may 
+                    suffer during the festival.
+                </p>
+
+                <p>Children under 12 must be supervised by an adult.</p>
+
+                <p>Entrance for Child Under 6 is Free</p>
+
+                <p>Management reserves the right to cancel/postpone Event at their own discretion.</p>
+
+                <p>Convenience charges are non-refundable.</p>
+
+                <p>Gates Open: 5pm and Gates Closing Time: 6:30pm</p>
+            </div>
+        </div>
+
+        <button id="proceedBtn" class="proceed-btn" disabled onclick="handleProceed()">
+            <a href="./payment.html">Proceed</a>
+        </button>
+    </div>
+
+    <script>
+        function toggleButton() {
+            var checkbox = document.getElementById('cnicTerm');
+            var button = document.getElementById('proceedBtn');
+            button.disabled = !checkbox.checked;
+        }
+
+        function handleProceed() {
+            alert('Proceeding to the event!');
+        }
+    </script>
+</body>
+</html>

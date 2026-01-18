@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="./images/logo.png">
+    <title>MA bus tickets in pakistan</title>
+    <link rel="stylesheet" href="./style.css">
+    <style>
+@import url('https://fonts.googleapis.com/css2?family=Creepster&display=swap');
+</style>
+
+</head>
+<body>
+    <header>
+    <div class="overall">
+        <div>
+            <ul class="h-section">
+                <img src="./images/location.png" alt="location" width="20px">
+                <li>Location: Lahore</li>
+            </ul>
+            </div>
+            <div class="h-sub-section">
+
+                <ul class="h-section">
+                    
+                    <img src="./images/call.png" alt="call" width="20px" >
+                    <li> 0322****</li> 
+                </ul>
+                <ul class="h-section">
+                    <img src="./images/mail.png" alt="Email" width="20px">
+                    <li> Easytravel@ticket.pk </li>
+                </ul>
+            </div>
+    </div>
+    </header>
+    <div class="header-main">
+    <div class="main">
+        <div >
+            <h3 >Easy<span>ticket</span></h3>
+        </div>
+        <div class="tickets">
+                  <ul>
+                    <li><a href="./Movies.html"><img src="./images/movies.png" alt="" width="20px">Movies</a></li>
+                    <li><a href="./Events.html"><img src="./images/event.png" alt="" width="20px">Events</a></li>
+                    <li><a href="./index.html"><img src="./images/bus.png" alt="" width="20px">Buses</a></li>
+                    <li><a href="./offers.html"><img src="./images/offer.png" alt="" width="20px">Offers</a></li>
+                </ul>
+        </div>
+    </div>
+    
+    <div class="buttons">
+     <div class="buttons">
+        <button onclick="openPop()">Sign in</button>
+   <!-- Button -->
+<!-- Button -->
+<button onclick="openPopup()">Register</button> 
+<!-- Popup -->
+  <div id="popupOverlay"> <div id="popupBox"> 
+    <iframe id="popupFrame" width="100%" height="500px"></iframe> 
+    <button id="closeBtn" onclick="closePopup()">Close</button> 
+</div> </div> </div> </div></div>
+
+ <script> 
+    function openPopup(){
+    document.getElementById("popupFrame").src = "register.html"; 
+     document.getElementById("popupOverlay").style.display = "flex"; 
+    } 
+     function openPop(){
+    document.getElementById("popupFrame").src = "signin.html"; 
+     document.getElementById("popupOverlay").style.display = "flex"; 
+    } 
+
+     function closePopup() { 
+        document.getElementById("popupOverlay").style.display = "none";
+        document.getElementById("popupFrame").src = "";} 
+    </script>
+ 
+
+  <div class="offers">
+<div>
+    <img src="./images/buses/young-adults-travelling-winter-time.jpg" alt="" width="200px">
+</div>
+<div class="playdium">
+    <h3>Playdium Offer!</h3>
+    <p>Enjoy Three Special Offers exclusively available on EasyTickets!</p>
+    <p>Valid till <b>31-December-2025</b></p>
+<a href="./offers-next.html"><button>View more</button></a>
+</div>
+  </div>
+
+
+
+    <footer>
+        <div class="footer">
+        <div>
+            <h3>QUICK LINKS</h3>
+            <ul>
+
+            
+            <li>
+                <a href="./index.html">Home  </a>
+            </li>
+            <li>
+                <a href="./about.html">About us</a>
+            </li>
+            <li>
+                <a href="./faq's.html">FAQ's</a>
+            </li>
+            <li>
+                <a href="./privacy.html">Privacy Policy</a>
+            </li>
+            <li>
+                <a href="./purchase-policy.html">Purchase Policy</a>
+            </li>
+            <li>
+             <a href="./contact-us.html">CONTACT US</a>
+            </li></ul>
+          
+        </div>
+        <div>
+            <h3>Download Mobile App</h3>
+            <p>Easy Tickets also offers information about 
+                upcoming movies, show <br>timings, movie trailers & reviews.</p>
+                <a href="#"><img src="./images/google play.png" alt="" width="160px"></a>
+                 <a href="#"><img src="./images/App store.png" alt="" width="160px"></a>
+        </div>
+
+         
+        </div>
+        <hr>
+       <div class="footer-last">
+            
+            <p>Copyright @ Easytickets. All rights reserved</p>
+            <div class="footer-a">
+                <a href="#"><img src="./images/facebook.png" alt=""  ></a>
+                 <a href="#"><img src="./images/instagram.png" alt=""  ></a>
+            </div>
+        </div>
+    </footer>
+   
+ 
+
+</body>
+</html>

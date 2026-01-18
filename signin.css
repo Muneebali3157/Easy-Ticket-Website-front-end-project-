@@ -1,0 +1,161 @@
+/* Dark overlay */
+.overlay {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Modal box */
+.align-form {
+    background: #fff;
+    width: 420px;
+    padding: 30px;
+    border-radius: 4px;
+    position: relative;
+}
+
+/* Close button */
+.close {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Inputs */
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+/* Captcha and forgot hai ye*/
+.arrange-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.captcha-box {
+    border: 1px solid #ccc;
+    padding: 8px;
+    display: flex;
+    justify-content: space-between;
+    width: 70%;
+    font-size: 13px;
+}
+
+.captcha-left {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.captcha-right {
+    text-align: right;
+    font-size: 10px;
+}
+
+.captcha-right img {
+    width: 40px;
+}
+
+.forget_pass a {
+    font-size: 13px;
+    text-decoration: none;
+}
+
+/* Sign in button hai ye */
+.signin-btn {
+    width: 100%;
+    background: #22b0c9;
+    color: white;
+    border: none;
+    padding: 14px;
+    font-size: 18px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+/* OR line ye hai */
+.or-line {
+    text-align: center;
+    margin: 20px 0;
+    position: relative;
+}
+
+.or-line span {
+    background: white;
+    padding: 0 10px;
+}
+
+.or-line::before,
+.or-line::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: 40%;
+    height: 1px;
+    background: #ccc;
+}
+
+.or-line::before {
+    left: 0;
+}
+
+.or-line::after {
+    right: 0;
+}
+
+/* Google or guest hai  */
+.google_guest {
+    display: flex;
+    gap: 10px;
+}
+
+.google_button {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: #db4437;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.google_button img {
+    width: 20px;
+}
+
+.guest-btn {
+    flex: 1;
+    background: #22b0c9;
+    color: white;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Bottom text */
+.bottom-text {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.bottom-text a {
+    text-decoration: none;
+}

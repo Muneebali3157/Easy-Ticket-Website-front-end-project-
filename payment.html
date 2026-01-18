@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Checkout Page</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- LEFT SIDE -->
+  <div class="contact-box">
+    <div class="contact-header">Contact Details</div>
+
+    <input type="text" id="name" placeholder="Name">
+    <input type="email" id="email" placeholder="Email">
+    <input type="tel" id="phone" placeholder="Phone Number">
+
+    <!-- Fake reCAPTCHA -->
+    <div class="recaptcha-box">
+      <input type="checkbox" id="robotCheck">
+      <label for="robotCheck">I'm not a robot</label>
+
+      <div class="recaptcha-logo">
+        <strong>reCAPTCHA</strong><br>
+        <small>Privacy · Terms</small>
+      </div>
+    </div>
+  </div>
+
+  <!-- RIGHT SIDE -->
+  <div class="summary-box">
+    <h2>Order Summary</h2>
+
+    <div class="row"><span>Location:</span><b>Alhamra Cultural Complex</b></div>
+    <div class="row"><span>Event:</span><b>Boomerang Shaam-e-Sad</b></div>
+    <div class="row"><span>Date:</span><b>09-January-26</b></div>
+    <div class="row"><span>Time:</span><b>06:00 PM</b></div>
+    <div class="row"><span>Quantity:</span><b>1</b></div>
+
+    <hr>
+
+    <div class="row"><span>Total Amount:</span><b>15000</b></div>
+    <div class="row"><span>Fee:</span><b>900</b></div>
+
+    <div class="net-amount">
+      Net Amount: <strong>Rs. 15900</strong>
+    </div>
+
+    <button class="pay-btn" onclick="proceedPayment()">
+      Proceed To Payment
+    </button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

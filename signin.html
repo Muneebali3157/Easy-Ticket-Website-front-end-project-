@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sign in</title>
+    <link rel="stylesheet" href="signin.css">
+</head>
+<body>
+
+<div class="overlay">
+    <div class="align-form">
+
+        <form onsubmit="login(event)">
+
+ <button id="closeBtn" onclick="closePopup()"><a href="./signin.html"></a>×</button>
+
+            <h1 class="header">Sign in</h1>
+
+            <input type="email" id="loginEmail" placeholder="Email" required>
+            <input type="password" id="loginPassword" placeholder="Password" required>
+
+            <div class="arrange-box">
+                <section class="captcha-box">
+                    <div class="captcha-left">
+                        <input type="checkbox" required>
+                        <label>I'm not a robot</label>
+                    </div>
+
+                    <div class="captcha-right">
+                        <img src="./images/register-chk.png" alt="recaptcha">
+                        <p>Privacy - Terms</p>
+                    </div>
+                </section>
+
+                <div class="forget_pass">
+                    <a href="#">Forgot Password?</a>
+                </div>
+            </div>
+
+            <button type="submit" class="signin-btn">SIGN IN</button>
+
+            <div class="or-line">
+                <span>OR</span>
+            </div>
+
+            <div class="google_guest">
+                <button class="google_button">
+                    <img src="./images/google.png" alt="G">
+                    <span>Google</span>
+                </button>
+
+                <input class="guest-btn" type="button" value="Continue as Guest">
+            </div>
+
+            <p class="bottom-text">
+                Not a member? <a href="./register.html">Sign up</a>
+            </p>
+
+        </form>
+
+    </div>
+</div>
+<script>
+function login(event) {
+    event.preventDefault();
+
+    const email = document.getElementById("loginEmail").value;
+    const password = document.getElementById("loginPassword").value;
+
+    const storedUser = JSON.parse(localStorage.getItem("registeredUser"));
+
+    if (!storedUser) {
+        alert("No user registered!");
+        return;
+    }
+
+    if (email === storedUser.email && password === storedUser.password) {
+
+        // save logged-in user
+        localStorage.setItem("loggedInUser", storedUser.fname);
+
+        alert("Welcome " + storedUser.fname + " 🎉");
+
+        // close sign-in overlay (NO redirect)
+        //document.querySelector(".overlay").style.display = "none";
+        let y=window.location.href=currentPage();
+        y.getElementById("closeBtn").click();
+        document.getElementById("closeBtn").click();
+
+
+    } else {
+        alert("Invalid email or password");
+    }
+}
+        
+</script>
+
+
+</body>
+</html>

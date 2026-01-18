@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="./images/logo.png">
+    <title>MA bus tickets in pakistan</title>
+    <link rel="stylesheet" href="./style.css">
+     <style>
+@import url('https://fonts.googleapis.com/css2?family=Creepster&display=swap');
+
+</style>
+
+</head>
+<body>
+    <header>
+    <div class="overall">
+        <div>
+            <ul class="h-section">
+                <img src="./images/location.png" alt="location" width="20px">
+                <li>Location: Lahore</li>
+            </ul>
+            </div>
+            <div class="h-sub-section">
+
+                <ul class="h-section">
+                    
+                    <img src="./images/call.png" alt="call" width="20px" >
+                    <li> 0322****</li> 
+                </ul>
+                <ul class="h-section">
+                    <img src="./images/mail.png" alt="Email" width="20px">
+                    <li> Easytravel@ticket.pk </li>
+                </ul>
+            </div>
+    </div>
+    </header>
+    
+
+    
+    <div class="header-main">
+    <div class="main">
+        <div >
+            <h3 >Easy<span>ticket</span></h3>
+        </div>
+        <div class="tickets">
+                <ul>
+                    <li><a href="./Movies.html"><img src="./images/movies.png" alt="" width="20px">Movies</a></li>
+                    <li><a href="./Events.html"><img src="./images/event.png" alt="" width="20px">Events</a></li>
+                    <li><a href="./index.html"><img src="./images/bus.png" alt="" width="20px">Buses</a></li>
+                    <li><a href="./offers.html"><img src="./images/offer.png" alt="" width="20px">Offers</a></li>
+                </ul>
+        </div>
+    </div>
+    <div class="buttons">
+        <button onclick="openPop()">Sign in</button>
+   <!-- Button -->
+<!-- Button -->
+<button onclick="openPopup()">Register</button> 
+<!-- Popup -->
+  <div id="popupOverlay"> <div id="popupBox"> 
+    <iframe id="popupFrame" width="100%" height="500px"></iframe> 
+    <button id="closeBtn" onclick="closePopup()">Close</button> 
+</div> </div> </div> </div>
+
+ <script> 
+    function openPopup(){
+    document.getElementById("popupFrame").src = "register.html"; 
+     document.getElementById("popupOverlay").style.display = "flex"; 
+    } 
+     function openPop(){
+    document.getElementById("popupFrame").src = "signin.html"; 
+     document.getElementById("popupOverlay").style.display = "flex"; 
+    } 
+
+     function closePopup() { 
+        document.getElementById("popupOverlay").style.display = "none";
+        document.getElementById("popupFrame").src = "";} 
+    </script>
+
+
+    <section>
+        <div class="main-picture-container">
+            <div class="sliding">
+            <img  id="changer" src="./images/movies/p23905086_v_h8_aa.jpg"  alt="">
+            </div>
+            <div class="type-area">
+            <h2 style="margin-left: 16px; color: aliceblue;">QUICK TICKETS</h2>
+            <div class="set-container">
+                <div class="set-type">
+                    <label style="color: aliceblue;">Movie</label><br>
+                    <select>
+                        <option >Select Movie</option>
+                        <option >Heart Of Stone</option>
+                        <option >Ballerina</option>
+                        <option >john-wick 2</option>
+                        <option >Extraction 2</option>
+
+                    </select>
+                </div>
+                <div class="set-type">
+                    <label style="color: aliceblue;">Cinema</label><br>
+                    <select>
+                        <option >Select Theater</option>
+                        <option >Emporium Mall</option>
+                        <option >Square Mall</option>
+                        <option >Dolmen Mall</option>
+                    </select>
+                </div>
+                <div class="set-type">
+                    <label style="color: aliceblue;">Date</label><br>
+                    <select>
+                        <option >Select Date</option>
+                        <option >December 10,2025</option>
+                        <option >January 1,2026</option>
+                        <option >December 29,2025</option>
+                    </select>
+                </div>
+                <div class="set-type">
+                    <label style="color: aliceblue;">Time</label><br>
+                    <select>
+                        <option >Select Time</option>
+                        <option >10:40 AM</option>
+                        <option >7:20 PM</option>
+                        <option >9:20 PM</option>
+                        <option >1:40 AM</option>
+                    </select>
+                </div>
+                <button class="set-type" type="submit" style="padding: 5px;background-color: rgb(75, 102, 255);color: aliceblue; margin-left: 16px;width: 90%; margin-top:9px ;"><a href="./movie-next.html">GET TICKET</a></button>
+            </div>
+            </div>
+            
+        </div>
+    </section>
+    <div class="other-container">
+        <div class="heading">
+            <h2 style="font-family: Georgia, 'Times New Roman', Times, serif; font-weight: bolder;font-size: 35px; margin-left: 19px;">Now Showing</h2>
+        </div>
+        <div class="grid-use" >
+            <div class="grd-work-outer">
+            <div class="grd-work">
+                <img src="./images/movies/ana-de-armas-as-eve-macarro-in-ballerina-2025-zw.jpg" width="220px" height="250px" alt="">
+                <p>Ballerina</p>
+            </div>
+            </div>
+            <div class="grd-work-outer">
+            <div class="grd-work">
+                <img src="./images/movies/john-wick-movie-2.jpg" width="220px" height="250px" alt="">
+                <p>JohnWick</p>
+            </div>
+            </div>
+            <div class="grd-work-outer">
+            <div class="grd-work">
+                <img src="./images/movies/p23905086_v_h8_aa.jpg" width="220px" height="250px" alt="">
+                <p>Heart Of Stone</p>
+            </div>
+            </div>
+            <div class="grd-work-outer">
+            <div class="grd-work" >
+                <img src="./images/movies/images (1).jpeg" width="220px" height="250px" alt="">
+                <p>Extraction 2</p>
+            </div>
+            </div>
+            <div class="grd-work-outer">
+            <div class="grd-work" style="margin-top: 12px;">
+                <img src="./images/movies/harry-potter-profile-pictures-1090-x-900-ky0b464qqgtewyn7.jpg" width="220px" height="250px" alt="">
+                <p>Harry Potter</p>
+            </div>
+            </div>
+            <div class="grd-work-outer">
+            <div class="grd-work" style="margin-top: 12px;">
+                <img src="./images/movies/movie-ironman-suit-wallpaper-2048x1152_49.jpg" width="220px" height="250px" alt="">
+                <p>IronMan</p>
+            </div>
+            </div>
+            <div class="grd-work-outer">
+            <div class="grd-work" style="margin-top: 12px;">
+                <img src="./images/movies/images.jpeg" width="220px" height="250px" alt="">
+                <p>Predator</p>
+            </div>
+            </div>
+        </div>
+    </div>
+</body>
+<script>
+    let image=["./images/movies/p23905086_v_h8_aa.jpg",
+    "./images/movies/ana-de-armas-as-eve-macarro-in-ballerina-2025-zw.jpg",
+    "./images/movies/john-wick-movie-2.jpg","./images/movies/images (1).jpeg"];
+    let index=0;
+
+    function changeit()
+    {
+        let imgTag=document.getElementById("changer");
+        imgTag.src=image[index];
+        index++;
+        if(index>=image.length){
+            index=0;
+        }
+    }
+    setInterval(changeit, 2000);
+</script>
+
+
+
+
+
+
+
+
+
+
+        <footer>
+        <div class="footer">
+        <div>
+            <h3>QUICK LINKS</h3>
+            <ul>
+
+            
+            <li>
+                <a href="./index.html">Home  </a>
+            </li>
+            <li>
+                <a href="./about.html">About us</a>
+            </li>
+            <li>
+                <a href="./faq's.html">FAQ's</a>
+            </li>
+            <li>
+                <a href="./privacy.html">Privacy Policy</a>
+            </li>
+            <li>
+                <a href="./purchase-policy.html">Purchase Policy</a>
+            </li>
+            <li>
+             <a href="./contact-us.html">CONTACT US</a>
+            </li></ul>
+          
+        </div>
+        <div>
+            <h3>Download Mobile App</h3>
+            <p>Easy Tickets also offers information about 
+                upcoming movies, show timings, movie trailers & reviews.</p>
+                <a href="#"><img src="./images/google play.png" alt="" width="160px"></a>
+                 <a href="#"><img src="./images/App store.png" alt="" width="160px"></a>
+        </div>
+
+         
+        </div>
+        <hr>
+       <div class="footer-last">
+            
+            <p>Copyright @ Easytickets. All rights reserved</p>
+            <div class="footer-a">
+                <a href="#"><img src="./images/facebook.png" alt=""  ></a>
+                 <a href="#"><img src="./images/instagram.png" alt=""  ></a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+    

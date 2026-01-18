@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+
+
+}
+
+body {
+    background: #f5f5f5;
+}
+
+.modal {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.modal-box {
+    width: 100%;
+    max-width: 450px;
+    background: #fff;
+    padding: 25px 30px;
+    border-radius: 5px;
+}
+
+.modal-box h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+.input-container {
+    position: relative;
+    width: 422px;
+    margin: 20px 0;
+}
+.input-container label {
+    position: absolute;
+    top: -10px;
+    left: 10px;
+    background: white;      
+    color: #1e90ff;         
+    font-size: 14px;
+}
+
+
+form input,
+form select {
+    width: 100%;
+    padding: 12px;
+    font-size: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+.captcha-box {
+    margin-bottom: 20px;
+}
+
+
+.btn {
+    margin-top: 12px;
+    width: 100%;
+    padding: 14px;
+    font-size: 18px;
+    border: none;
+    background: #0da4c9;
+    color: white;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #0788a9;
+}
+
+section
+{
+
+    border: 2px solid grey;
+    border-radius: 7px;
+    position: relative;
+    width: 50%;
+
+}
+section input
+{
+    position:absolute;
+    top: 3px;
+    left: -10px;
+}
+section img
+{
+    position: absolute;
+    top: 3px;
+    right: 9px;
+
+    width: 30px;
+}
+section .recapt
+{
+    font-size: 9px ;
+    
+    margin-left: 81%;
+}
+section .recaptc
+{
+    font-size: 9px ;
+    margin-left: 76%;
+}
